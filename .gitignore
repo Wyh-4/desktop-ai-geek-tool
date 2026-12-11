@@ -1,0 +1,38 @@
+# --- 依赖与构建产物 ---
+node_modules/
+dist/
+dist-electron/
+out/
+build/
+release/
+*.spec
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# --- 后端可执行文件 ---
+backend/backend.exe
+backend/backend
+backend/dist/
+backend/build/
+
+# --- 本地配置与密钥（绝对不要提交） ---
+.env
+.env.*
+config.json
+*.key
+
+# --- 编辑器与系统 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- 日志与临时文件 ---
+*.log
+*.tmp
